@@ -1,4 +1,4 @@
-# Jorma Jortikka
+# Jorma Jortikka (Ohjaaja)
 
 ![](http://images.clipartof.com/small/1164730-Cartoon-Of-A-Happy-Male-Nurse-Carrying-A-Clipboard-Royalty-Free-Vector-Clipart.jpg)
 
