@@ -1,6 +1,6 @@
 # Minna Manninen (Koulutusvastaava)
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+![](http://www.clipartkid.com/images/159/teacher-stock-photos-illustrations-and-vector-art-3pERKR-clipart.jpg)
 
   * Minna Manninen
   * Minna on 36-vuotias opettaja JAMKissa. 
