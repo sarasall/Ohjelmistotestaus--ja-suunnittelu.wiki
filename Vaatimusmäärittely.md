@@ -19,17 +19,11 @@
 
 ## Johdatus
 
-Tämän vaatimusmäärittelyn tarkoituksena on suunnitella mahdollisimman selkeästi tilaajan, eli Karo Saharisen pyynnöstä opinnäytetyön arviointiin tarkoitetun työkalun paranneltu ja yksinkertaistettu versio, mikä helpottaa kaikkien opinnäytetyön arviointiprosessiin osallistuvien henkilöiden työtaakkaa. 
+Tämän vaatimusmäärittelyn tarkoituksena on suunnitella mahdollisimman selkeästi tilaajan, eli Karo Saharisen pyynnöstä opinnäytetyön arviointiin tarkoitetun digitaalisen työkalun paranneltu ja yksinkertaistettu versio, mikä helpottaa kaikkien opinnäytetyön arviointiprosessiin osallistuvien henkilöiden työtaakkaa. 
 
 ### Palvelukuvaus
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? 
+Tilaaja haluaa palvelun, eli opinnäytetyön arviointityökalun olevan digitaalinen työkalu, minkä avulla opinnäytetyön arvioiminen helpottuu eri osapuolten välillä verrattuna nykyisestä toimintatavasta. Opinnäytetyön arviointityökalun tulisi toimia järjestelmänä, johon opiskelija voi ladata viimeimmän versionsa opinnäytetyöstä kun se on hyväksytty arvioitavaksi ja järjestelmän avulla tästä menee tieto kaikille opinnäytetyön arvioijille sähköpostiin. Sähköpostissa on linkki opinnäytetyöhön, mikä aukeaa linkin kautta järjestelmässä. Järjestelmään pääsee kirjautumaan esimerkiksi JAMKin tunnuksilla. Järjestelmässä kaikki arvioijat (ohjaaja 1, ohjaaja 2, tilaaja, vertaisarvioija ja itseisarvioija) pääsevät lukemaan opinnäytetyön ja jättämään omat arvionsa sisällöstä numeerisella kavakkeella sekä vapaamuotoisella tekstikentällä. Sivustolla on näkyvissä mikäli jokin arvioijista ei ole jättänyt arviotaan. Lisäksi sivustolta nähdään arvioiden keskitetty keskiarvo. Käsittelypalaverissa määritellään lopullinen arvosana opinnäytetyölle ja lisätään arvosana järjestelmään. Tämän jälkeen tiedot siirtyvät Theseus-tietokantaan ja poistuvat opinnäytetyön arviointityökalusta.
 
 ### Vaatimusmäärittelytyön tilaaja
 
