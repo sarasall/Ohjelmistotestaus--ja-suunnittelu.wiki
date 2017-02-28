@@ -58,7 +58,7 @@ Alla linkit asiakasprofiileihin:
 * [Jorma Jortikka](Asiakasprofiili3)
 * [Lille Hacker Leskelä](Asiakasprofiili4)
 * [Seppo Sepittäjä](Asiakasprofiili5)
-
+* [Minna Manninen](Asiakasprofiili6)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
