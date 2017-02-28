@@ -53,11 +53,11 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 Alla linkit asiakasprofiileihin:
 
-[Unna Munakas](Asiakasprofiili1)
-[Jussi Jukanpoika](Asiakasprofiili2)
-[Jorma Jortikka](Asiakasprofiili3)
-[Lille Hacker Leskelä](Asiakasprofiili4)
-[Liisa Leskelä](Asiakasprofiili)
+* [Unna Munakas](Asiakasprofiili1)
+* [Jussi Jukanpoika](Asiakasprofiili2)
+* [Jorma Jortikka](Asiakasprofiili3)
+* [Lille Hacker Leskelä](Asiakasprofiili4)
+* [Seppo Sepittäjä](Asiakasprofiili5)
 
 
 ## Sidosryhmäkuva (Stakeholder map)
