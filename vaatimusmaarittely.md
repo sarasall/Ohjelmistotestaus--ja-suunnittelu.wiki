@@ -51,8 +51,10 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[Alla linkit profiileihin:]()
-[Unna Munakas](profiili1)
+Alla linkit profiileihin:
+
+[Unna Munakas](Asiakasprofiili1)
+[Jussi Jukanpoika](Asiakasprofiili2)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
