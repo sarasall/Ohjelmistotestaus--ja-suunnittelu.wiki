@@ -15,4 +15,4 @@ Uhka opinnäytetyön arviointityökalulle
 
 ### Välineet ja vehkeet:
 
-Kotona Lillellä on tehokone, joka jaksaa pyörittää raskaimmatkin softat.
+Kotona Lillellä on tehokone, mikä jaksaa pyörittää raskaimmatkin softat.
