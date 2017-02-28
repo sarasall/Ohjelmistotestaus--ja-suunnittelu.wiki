@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * Slack: k8500 / Github: sarasall
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
+* [Linkki vaatimusmäärittelyyn](Vaatimusmäärittely)
 
 
 
