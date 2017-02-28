@@ -33,11 +33,11 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+Vaatimusmäärittelyn tilaajana toimii Jyväskylän Ammattikorkeakoulun IT-Instituutin koulutusvastaava Karo Saharinen.
 
 ### Vaatimusmäärittelyn toimittaja
 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Vaatimusmäärittelyn toimittaa Jyväskylän Ammattikorkeakoulun opiskelija Sara Sallinen.
 
 ## Asiakastarina
 
@@ -51,10 +51,10 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Alla linkit profiileihin:
+Alla linkit asiakasprofiileihin:
 
-[Unna Munakas](Asiakasprofiili1)
-[Jussi Jukanpoika](Asiakasprofiili2)
+*[Unna Munakas](Asiakasprofiili1)
+*[Jussi Jukanpoika](Asiakasprofiili2)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
