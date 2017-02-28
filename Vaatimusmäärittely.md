@@ -66,7 +66,7 @@ Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolor
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
 dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
 
-![Tähän tulee kartta](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/sidosryhmakartta.png)
+![Tähän tulee kartta](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/sidosryhmakartta1.png)
 
 ## Asiakaspolku (Customer Journey)
 
