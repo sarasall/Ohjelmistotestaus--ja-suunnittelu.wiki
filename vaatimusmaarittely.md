@@ -19,7 +19,7 @@
 
 ## Johdatus
 
-Tämän vaatimusmäärittelyn tarkoituksena on suunnitella mahdollisimman selkeästi tilaajan, eli Karo Saharisen pyynnöstä opinnäytetyön arviointiin tarkoitetun työkalun paranneltu ja yksinkertaistettu versio. 
+Tämän vaatimusmäärittelyn tarkoituksena on suunnitella mahdollisimman selkeästi tilaajan, eli Karo Saharisen pyynnöstä opinnäytetyön arviointiin tarkoitetun työkalun paranneltu ja yksinkertaistettu versio, mikä helpottaa kaikkien opinnäytetyön arviointiprosessiin osallistuvien henkilöiden työtaakkaa. 
 
 ### Palvelukuvaus
 
