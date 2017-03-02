@@ -56,7 +56,7 @@ Alla linkit asiakasprofiileihin:
 
 ## Asiakaspolku (Customer Journey)
 
-![]()
+![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/Asiakaspolku1.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
