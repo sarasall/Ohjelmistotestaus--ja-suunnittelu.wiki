@@ -23,5 +23,10 @@
  4. Ohjaaja 1 lisää käyttöoikeudet muille opinnäytetyön arvioijille.
  5. Ohjaaja 1 lataa opinnäytetyön järjestelmään. 
 
-### Poikeukkset: 
- P1. 
+### Poikkeukset: 
+
+ P4.1 Käyttöoikeuksien lisääminen ei onnistu - Arvioijalla ei ole voimassaolevia tunnuksia 
+
+### Lopputulos:
+
+* Opinnäytetyö on ladattu onnistuneesti opinnäytetyön arviointityökaluun ja jää odottamaan opinnäytetyön arviointeja.
