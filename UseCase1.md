@@ -9,6 +9,7 @@
 
 ### Esitiedot/ehdot:
 
+* Opiskelijalla on oltava JAMKissa opiskeluoikeus
 * Oppilaalla oltava aihe minkä koulutusvastaava on hyväksynyt
 * Koulutusvastaava on ilmoittanut hyväksytyn aiheen Ohjaaja 1:lle
 * Ohjaaja 1:llä on JAMKin tunnukset voimassa
@@ -16,8 +17,11 @@
 
 ### Käyttötapauksen kuvaus:
  
-* 1. Oppilas lähettää lähestulkoon valmiin opinnäytetyön Ohjaaja 1:lle.
-* 2. Ohjaaja 1 kirjautuu JAMKin tunnuksilla opinnäytetyön arviointityökaluun.
-* 3. Ohjaaja 1 lisää uuden opinnäytetyön arvioinnin työkaluun.
-* 4. Ohjaaja 1 lisää käyttöoikeudet muille opinnäytetyön arvioijille.
-* 5. Ohjaaja 1 lataa opinnäytetyön järestelmään. 
+ 1. Oppilas lähettää lähestulkoon valmiin opinnäytetyön Ohjaaja 1:lle.
+ 2. Ohjaaja 1 kirjautuu JAMKin tunnuksilla opinnäytetyön arviointityökaluun.
+ 3. Ohjaaja 1 lisää uuden opinnäytetyön arvioinnin työkaluun.
+ 4. Ohjaaja 1 lisää käyttöoikeudet muille opinnäytetyön arvioijille.
+ 5. Ohjaaja 1 lataa opinnäytetyön järjestelmään. 
+
+### Poikeukkset: 
+ P1. 
