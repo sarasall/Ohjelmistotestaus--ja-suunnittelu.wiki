@@ -70,9 +70,6 @@ Alla linkit asiakasprofiileihin:
 | GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 ### Use Case 1: 
@@ -81,11 +78,11 @@ Alla linkit asiakasprofiileihin:
 
 ![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/UseCaseOPNLataus.png)
 
-### Use Case 1: 
+### Use Case 2: 
 
 * [Opinnäytetyön arviointi](UseCase2)
 
-![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/UseCaseOPNLataus.png)
+![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/UseCase2OPNarviointi.png)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
