@@ -88,16 +88,20 @@ Alla linkit asiakasprofiileihin:
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| FR1 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| FR2 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| FR3 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| FR4 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| FR5 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-
+| NFR1 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFR2 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFR3 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFR4 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFR5 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 ### Suorituskyky? (Performance)
 
