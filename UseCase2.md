@@ -17,11 +17,10 @@
 
 ### Käyttötapauksen kuvaus:
  
- 1. Arviointityökalusta lähtee arvioijille (ohjaaja 1, ohjaaja 2, tilaaja, vertaisarvioija ja itseisarvioija) sähköpostitse pyyntö opinnäytetyön arvioinnista ja linkki nettisivulle.
- 2. Arvioijat käyvät jättämässä arvioinnit.
- 3. Sivulla on näkyvissä keskitetty keskiarvo.
- 4. Opiskelija saa ilmoituksen sähköpostiinsaa kun kaikki kommentit ja arvioinnit on jätetty.
- 5. Opiskelija tekee muutokset opinnäytetyöhön.
+ 1. Arviointityökalusta lähtee kaikille arvioijille sähköpostitse pyyntö opinnäytetyön arvioinnista ja linkki nettisivulle.
+ 2. Arvioijat jättävät arvioinnit.
+ 4. Opiskelija saa ilmoituksen sähköpostiinsa kun kaikki arvioinnit on jätetty.
+ 5. Opiskelija tekee muutokset opinnäytetyöhön ja päivittää uuden version työkaluun. 
  6. Opiskelija hyväksyy oppinnäytetyönsä valmiiksi kun kohdat 1-5 toistettu tarpeeksi monta kertaa.
  7. Ohjaaja 1 saa tiedon opinnäytetyön valmistumisesta.
  8. Opinnäytetyö lähtee kielitarkistukseen.
@@ -31,6 +30,7 @@
 ### Poikkeukset: 
 
  P1.1 Arvioija ei reagoi linkkiin - Järjestelmästä lähtee muistutus ajan x päästä 
+ P6.1 Opiskelija ei käy hyväksymässä opinnäytetyötään valmiiksi - Järjestelmästä lähtee muistutus ajan x päästä
 
 ### Lopputulos:
 
