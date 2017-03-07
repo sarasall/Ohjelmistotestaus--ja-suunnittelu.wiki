@@ -1,5 +1,5 @@
 ## Use Case 2: Opinnäytetyön arviointi
-![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/UseCaseOPNLataus.png)
+![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/UseCase2OPNarviointi.png)
 
 ### Laatija: Sara Sallinen
 
