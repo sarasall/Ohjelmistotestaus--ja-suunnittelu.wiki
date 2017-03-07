@@ -75,8 +75,10 @@ Alla linkit asiakasprofiileihin:
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+### Use Case 1: 
+* [Opinnäytetyön lataaminen arviointityökaluun](UseCase1)
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/UseCaseOPNLataus.png)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
