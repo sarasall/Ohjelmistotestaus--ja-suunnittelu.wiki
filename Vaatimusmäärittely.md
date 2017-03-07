@@ -76,14 +76,18 @@ Alla linkit asiakasprofiileihin:
 ## Yleiset käyttötapaukset (General Use Cases)
 
 ### Use Case 1: 
+
 * [Opinnäytetyön lataaminen arviointityökaluun](UseCase1)
 
 ![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/UseCaseOPNLataus.png)
 
+### Use Case 1: 
+
+* [Opinnäytetyön arviointi](UseCase2)
+
+![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/UseCaseOPNLataus.png)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
-
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
