@@ -67,8 +67,8 @@ Alla linkit asiakasprofiileihin:
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Opiskelijalla tulee olla voimassaoleva opinto-oikeus | Asiakastiedot | Opintotoimisto | 
+| GENREQ002 | Koulutusvastaava on hyväksynyt opinnäytetyön aiheen | Aihe | Koulutusvastaava | 
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
