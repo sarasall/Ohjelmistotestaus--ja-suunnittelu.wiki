@@ -97,6 +97,8 @@ Alla linkit asiakasprofiileihin:
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
 | NFR1 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFR2 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFR3 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
