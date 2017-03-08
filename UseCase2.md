@@ -22,7 +22,7 @@
 * [Jorma Jortikka (Ohjaaja 1)](Asiakasprofiili3)
 * Ohjaaja 2
 * [Seppo Sepittäjä (Tilaaja)](Asiakasprofiili5)
-* [Minna Manninen(Koulutusvastaava)](Asiakasprofiili6)
+* [Minna Manninen (Koulutusvastaava)](Asiakasprofiili6)
 
 ### Käyttötapauksen kuvaus:
  
