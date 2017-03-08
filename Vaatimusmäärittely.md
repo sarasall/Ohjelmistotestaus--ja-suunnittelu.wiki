@@ -88,12 +88,15 @@ Alla linkit asiakasprofiileihin:
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| FR1 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| FR2 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| FR3 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| FR4 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| FR5 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
+| FR1 | Järjestelmään pääsee kirjautumaan JAMKin tunnuksilla | Toiminnallinen | Kuka vastaa | 
+| FR2 | Järjestelmästään voi muokata käyttöoikeuksia | Toiminnallinen | Kuka vastaa | 
+| FR3 | Järjestelmä ilmoittaa sähköpostilla kun opinnäytetyö on valmis arvioitavaksi | Toiminnallinen | Kuka vastaa | 
+| FR4 | Järjestelmä lähettää sähköpostilla muistutuksen mikäli arviointia ei ole tehty x-aikaan mennessä | Toiminnallinen | Kuka vastaa | 
+| FR5 | Järjestelmään pitää pystyä jättämään vapaamuotoisia kommentteja arviointilomakkeeseen | Toiminnallinen | Kuka vastaa | 
+| FR6 | Opinnäytetyötä voi selata pdf-muodossa nettiselaimen kautta| Toiminnallinen | Kuka vastaa | 
+| FR7 | Järjestelmässä tulee näkyä arviointien keskitetty keskiarvo | Toiminnallinen | Kuka vastaa | 
+| FR8 | Arviointeja suoraan voi nähdä Ohjaaja 1, Ohjaaja 2 ja Opiskelija | Toiminnallinen | Kuka vastaa | 
+| FR9 | Opiskelijan-näkymässä tulee olla nappi, mistä hän voi hyväksyä opinnäytetyön valmiiksi | Toiminnallinen | Kuka vastaa | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
