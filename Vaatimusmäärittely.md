@@ -50,7 +50,7 @@ Alla linkit asiakasprofiileihin:
 * [Unna Munakas (Opiskelija)](Asiakasprofiili1)
 * [Jussi Jukanpoika (Vertaisopiskelija)](Asiakasprofiili2)
 * [Jorma Jortikka (Ohjaaja 1)](Asiakasprofiili3)
-* [Lille Hacker Leskelä] (Uhka)(Asiakasprofiili4)
+* [Lille Hacker Leskelä (Uhka)](Asiakasprofiili4)
 * [Seppo Sepittäjä (Tilaaja)](Asiakasprofiili5)
 * [Minna Manninen(Koulutusvastaava)](Asiakasprofiili6)
 
