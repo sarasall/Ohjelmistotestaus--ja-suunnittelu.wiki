@@ -52,7 +52,7 @@ Alla linkit asiakasprofiileihin:
 * [Jorma Jortikka (Ohjaaja 1)](Asiakasprofiili3)
 * [Lille Hacker Leskelä (Uhka)](Asiakasprofiili4)
 * [Seppo Sepittäjä (Tilaaja)](Asiakasprofiili5)
-* [Minna Manninen(Koulutusvastaava)](Asiakasprofiili6)
+* [Minna Manninen (Koulutusvastaava)](Asiakasprofiili6)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
@@ -69,6 +69,7 @@ Alla linkit asiakasprofiileihin:
 |:-:|:-:|:-:|:-:|
 | GENREQ001 | Opiskelijalla tulee olla voimassaoleva opinto-oikeus | Asiakastiedot | Opintotoimisto | 
 | GENREQ002 | Koulutusvastaava on hyväksynyt opinnäytetyön aiheen | Aihe | Koulutusvastaava | 
+| GENREQ003 | Mikäli opinnäytetyöllä on erillinen tilaaja, tilaa opintotoimisto tilaajalle väliaikaset tunnukset arviointia varten | Aihe | Koulutusvastaava | 
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
