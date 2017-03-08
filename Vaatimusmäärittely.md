@@ -47,12 +47,12 @@ Opiskelija saa ilmoituksen sähköpostiinsa itsearviointia varten ja voi samalla
 
 Alla linkit asiakasprofiileihin:
 
-* [Unna Munakas](Asiakasprofiili1)
-* [Jussi Jukanpoika](Asiakasprofiili2)
-* [Jorma Jortikka](Asiakasprofiili3)
-* [Lille Hacker Leskelä](Asiakasprofiili4)
-* [Seppo Sepittäjä](Asiakasprofiili5)
-* [Minna Manninen](Asiakasprofiili6)
+* [Unna Munakas (Opiskelija)](Asiakasprofiili1)
+* [Jussi Jukanpoika (Vertaisopiskelija)](Asiakasprofiili2)
+* [Jorma Jortikka (Ohjaaja 1)](Asiakasprofiili3)
+* [Lille Hacker Leskelä] (Uhka)(Asiakasprofiili4)
+* [Seppo Sepittäjä (Tilaaja)](Asiakasprofiili5)
+* [Minna Manninen(Koulutusvastaava)](Asiakasprofiili6)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
