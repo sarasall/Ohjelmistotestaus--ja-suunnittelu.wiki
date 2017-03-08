@@ -23,9 +23,9 @@ Tämän vaatimusmäärittelyn tarkoituksena on suunnitella mahdollisimman selke�
 
 ### Palvelukuvaus
 
-Tilaaja haluaa palvelun, eli opinnäytetyön arviointityökalun olevan digitaalinen työkalu, minkä avulla opinnäytetyön arvioiminen helpottuu eri osapuolten välillä verrattuna nykyiseen toimintatapaan. Opinnäytetyön arviointityökalun tulee toimia järjestelmänä, johon Ohjaaja 1 lataa viimeisimmän versionsa oppilaan tekemästä opinnäytetyöstä kun se on hyväksytty arvioitavaksi. Järjestelmästä lähtee sähköpostilla pyyntö kaikille opinnäytetyön arvioijille (ohjaaja 1, ohjaaja 2, tilaaja, vertaisarvioija ja itseisarvioija) arvioida opinnäytetyö ja linkki järjestelmään arviointia varten Järjestelmään pääsee kirjautumaan esimerkiksi opiskelijatunnuksella. 
+Tilaaja haluaa palvelun, eli opinnäytetyön arviointityökalun olevan digitaalinen työkalu, minkä avulla opinnäytetyön arvioiminen helpottuu eri osapuolten välillä verrattuna nykyiseen toimintatapaan. Opinnäytetyön arviointityökalun tulee toimia järjestelmänä, johon Ohjaaja 1 lataa viimeisimmän versionsa oppilaan tekemästä opinnäytetyöstä kun se on hyväksytty arvioitavaksi. Järjestelmästä lähtee sähköpostilla pyyntö kaikille opinnäytetyön arvioijille (ohjaaja 1, ohjaaja 2, tilaaja, vertaisarvioija ja itseisarvioija) arvioida opinnäytetyö ja linkki järjestelmään arviointia varten Järjestelmään pääsee kirjautumaan esimerkiksi opiskelijatunnuksella/muulla JAMKin tunnuksella. 
 
-Järjestelmässä kaikki arvioijat  pääsevät lukemaan opinnäytetyön ja jättämään omat arvionsa sisällöstä numeerisella kavakkeella sekä jättämään kommentteja vapaamuotoiseen tekstikenttään. Sivustolla on näkyvissä mikäli jokin arvioijista ei ole jättänyt arviotaan. Lisäksi sivustolta nähdään jätettyjen arviointejen keskitetty keskiarvo. Kun kaikki ovat tehneet opinnäytetyön arvioinnin, menee opiskelijalle tästä sähköpostilla tieto, ja hän voi tehdä kommenttien ja arviointien perusteella tarvittavat muutokset opinnäytetyöhönsä. Kun opiskelija on tehnyt muutokset, saavat kaikki osapuolet jälleen arviointipyynnön sähköpostiin. Tätä jatkuu niin pitkään, että opiskelija käy täppäämässä opinnäytetyönsä valmiiksi. Tämän jälkeen kaikki saavat tiedot valmistuneesta opinnäytetyöstä ja opinnäytetyöpalaveri sovitaan. Ennen palaveria opinnäytetyö käy kielitarkistuksessa. IT-instituutin henkilökunta tekee lopullisen arvioinnin ja kirjaa arvosanan arviointityökaluun. Valmis työ poistuu arviointityökalusta ja siirtyy Theseukseen.
+Järjestelmässä kaikki arvioijat  pääsevät lukemaan opinnäytetyön ja jättämään omat arvionsa sisällöstä numeerisella kavakkeella sekä jättämään kommentteja vapaamuotoiseen tekstikenttään. Sivustolla on näkyvissä mikäli jokin arvioijista ei ole jättänyt arviotaan. Lisäksi sivustolta nähdään jätettyjen arviointien keskitetty keskiarvo. Kun kaikki ovat tehneet opinnäytetyön arvioinnin, menee opiskelijalle tästä sähköpostilla tieto, ja hän voi tehdä kommenttien ja arviointien perusteella tarvittavat muutokset opinnäytetyöhönsä. Kun opiskelija on tehnyt muutokset, saavat kaikki osapuolet jälleen arviointipyynnön sähköpostiin. Tätä jatkuu niin pitkään, että opiskelija käy täppäämässä opinnäytetyönsä valmiiksi. Tämän jälkeen kaikki saavat tiedot valmistuneesta opinnäytetyöstä ja opinnäytetyöpalaveri sovitaan. Ennen palaveria opinnäytetyö käy kielitarkistuksessa. IT-instituutin henkilökunta tekee lopullisen arvioinnin ja kirjaa arvosanan arviointityökaluun. Valmis työ poistuu arviointityökalusta ja siirtyy Theseukseen.
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -37,11 +37,11 @@ Vaatimusmäärittelyn toimittaa Jyväskylän Ammattikorkeakoulun opiskelija Sara
 
 ## Asiakastarina
 
-Asiakastarina oppilaan Unna Munakas näkökulmasta
+Asiakastarina oppilaan Unna Munakas näkökulmasta:
 
 Oppilas on opinnoissaan siinä pisteessä, että aloittaa opinnäytetyön tekemisen. Hän saa työnantajaltaan opinnäytetyölle aiheen. Hän ilmoittaa koulutusvastaavalle aiheen ja saakin koulutusvastaavalta sähköpostiin tiedon aiheen hyväksymisestä. Koulutusvastaava siirtää opinnäytetyön Ohjaaja 1:lle, jonka opiskelija työstää opinnäytetyötään. Kun opiskelija on viimein saanut työnsä lähes valmiseen versioon, viedään opinnäytetyö arviointityökaluun Ohjaaja 1 toimesta. 
 
-Opiskelija saa ilmoituksen sähköpostiinsa itsearviointia varten ja voi samalla tarkistaa ovatko muut arvioijat jo jättäneet arvionsa. Opiskelija voi käydä tarkistelemassa arvioiden keskiarvoa ja katsomassa jätettyjä kommentteja. Kun kaikki osapuolet ovat tehneet arvioinnin, saa opiskelija tästä tiedon sähköpostiinsa ja voi tehä arviointien perusteella muutoksia opinnäytetyöhönsä. Muutosten jälkeen tehdään taas arvioinnit uudelleen ja tarvittavat muutokset. Kun opiskelija on tyytyväinen opinnäytetyöhänsä, käy hän merkitsemässä työn valmiiksi arviointityökalusta ja jää odottamaan opinnäytetyöpalaverissa päätettyä arvosanaa.
+Opiskelija saa ilmoituksen sähköpostiinsa itsearviointia varten ja voi samalla tarkistaa ovatko muut arvioijat jo jättäneet arvionsa. Opiskelija voi käydä tarkistelemassa arvioiden keskiarvoa ja katsomassa jätettyjä kommentteja. Kun kaikki osapuolet ovat tehneet arvioinnin, saa opiskelija tästä tiedon sähköpostiinsa ja voi tehä arviointien perusteella muutoksia opinnäytetyöhönsä. Muutosten jälkeen tehdään arvioinnit taas uudelleen ja tehdään tarvittavat muutokset. Kun opiskelija on tyytyväinen opinnäytetyöhänsä, käy hän merkitsemässä työn valmiiksi arviointityökalusta ja jää odottamaan opinnäytetyöpalaverissa päätettyä arvosanaa.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
@@ -88,7 +88,7 @@ Alla linkit asiakasprofiileihin:
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| FR1 | Järjestelmään pääsee kirjautumaan JAMKin tunnuksilla | Toiminnallinen | Kuka vastaa | 
+| FR1 | Järjestelmään kirjaudutaan JAMKin tunnuksilla | Toiminnallinen | Kuka vastaa | 
 | FR2 | Järjestelmästään voi muokata käyttöoikeuksia | Toiminnallinen | Kuka vastaa | 
 | FR3 | Järjestelmä ilmoittaa sähköpostilla kun opinnäytetyö on valmis arvioitavaksi | Toiminnallinen | Kuka vastaa | 
 | FR4 | Järjestelmä lähettää sähköpostilla muistutuksen mikäli arviointia ei ole tehty x-aikaan mennessä | Toiminnallinen | Kuka vastaa | 
@@ -163,12 +163,6 @@ Alla linkit asiakasprofiileihin:
 | [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
 
 ## Julkaisun suunnitelma
 
@@ -177,7 +171,6 @@ Alla linkit asiakasprofiileihin:
 | 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
 # Palvelun/ohjelmiston arkkitehtuuri 
