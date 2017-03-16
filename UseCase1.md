@@ -30,7 +30,7 @@
 
 ### Poikkeukset: 
 
- P4.1 Käyttöoikeuksien lisääminen ei onnistu - Arvioijalla ei ole voimassaolevia tunnuksia 
+* P4.1 Käyttöoikeuksien lisääminen ei onnistu - Arvioijalla ei ole voimassaolevia tunnuksia 
 
 ### Lopputulos:
 
