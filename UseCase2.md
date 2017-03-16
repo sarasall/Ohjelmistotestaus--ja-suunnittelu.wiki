@@ -15,7 +15,7 @@
 * Ohjaaja 1 on lisännyt arvioijille käyttöoikeudet opinnäytetyön arviointiin
 * Ohjaaja 1 on ladannut opinnäytetyön arviointityökaluun
 
-### Käyttäjät:
+### Käyttäjäroolit:
 
 * [Unna Munakas (Opiskelija)](Asiakasprofiili1)
 * [Jussi Jukanpoika (Vertaisopiskelija)](Asiakasprofiili2)
@@ -38,8 +38,8 @@
 
 ### Poikkeukset: 
 
- P1.1 Arvioija ei reagoi linkkiin - Järjestelmästä lähtee muistutus ajan x päästä 
- P6.1 Opiskelija ei käy hyväksymässä opinnäytetyötään valmiiksi - Järjestelmästä lähtee muistutus ajan x päästä
+P1.1 Arvioija ei reagoi linkkiin - Järjestelmästä lähtee muistutus ajan x päästä 
+P6.1 Opiskelija ei käy hyväksymässä opinnäytetyötään valmiiksi - Järjestelmästä lähtee muistutus ajan x päästä
 
 ### Lopputulos:
 
