@@ -7,7 +7,7 @@
 * Versio: 1.0 / 07.03.2017
 * Prosessi: Opinnäytetyön lataaminen arviointityökaluun
 
-### Käyttäjät:
+### Käyttäjäroolit:
 
 * [Unna Munakas (Opiskelija)](Asiakasprofiili1)
 * [Jorma Jortikka (Ohjaaja 1)](Asiakasprofiili3)
