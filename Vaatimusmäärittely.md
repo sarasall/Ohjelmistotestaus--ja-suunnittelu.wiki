@@ -4,7 +4,7 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](Asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](Sidosryhmät ja profiilikuvaukset)
+* [Sidosryhmät ja profiilikuvaukset]
 * [Sidosryhmäkuva](Sidosryhmäkuva)
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
@@ -96,21 +96,20 @@ Alla linkit asiakasprofiileihin:
 | FR5 | Järjestelmään pitää pystyä jättämään vapaamuotoisia kommentteja arviointilomakkeeseen | Toiminnallinen | Kuka vastaa | 
 | FR6 | Opinnäytetyötä voi selata pdf-muodossa nettiselaimen kautta| Toiminnallinen | Kuka vastaa | 
 | FR7 | Järjestelmässä tulee näkyä arviointien keskitetty keskiarvo | Toiminnallinen | Kuka vastaa | 
-| FR8 | Arviointeja suoraan voi nähdä Ohjaaja 1, Ohjaaja 2 ja Opiskelija | Toiminnallinen | Kuka vastaa | 
-| FR9 | Opiskelijan-näkymässä tulee olla nappi, mistä hän voi hyväksyä opinnäytetyön valmiiksi | Toiminnallinen | Kuka vastaa | 
+| FR8 | Arviointeja voi nähdä ainoastaan Ohjaaja 1, Ohjaaja 2 ja Opiskelija | Toiminnallinen | Kuka vastaa | 
+| FR9 | Opiskelijan arviointivalikossa tulee pystyä hyväksymään opinnäytetyö valmiiksi | Toiminnallinen | Kuka vastaa | | FR10 | Sivuston tulee toimia suomeksi ja englanniksi | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| NFR1 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| NFR2 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFR1 | Järjestelmän tulee olla helppokäyttöinen | Mikä osa-alue | Kuka vastaa | 
+| NFR2 | Järjestelmän tuotantokustannusten on jäätävä alle XXXX euron | Liiketoiminta | Kuka vastaa | 
 | NFR3 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFR4 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFR5 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 ### Suorituskyky? (Performance)
-
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -119,7 +118,6 @@ Alla linkit asiakasprofiileihin:
 | REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 
 ### Luotettavuus?
-
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -133,16 +131,14 @@ Alla linkit asiakasprofiileihin:
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| SREQ001 | Sivustolla käytetään salattua yhteyttä | Tietoturva | Kuka vastaa | 
+| SREQ002 | Sähköpostiin menevä viesti on salattu | Tietoturva | Kuka vastaa | 
+| SREQ003 |  | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 
 ### Käytettävyys
-
-
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
