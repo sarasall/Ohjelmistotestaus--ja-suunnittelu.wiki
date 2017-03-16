@@ -64,7 +64,7 @@ Alla linkit asiakasprofiileihin:
 
 ## Tarttumapinta (Touchpoint)
 
-![]()
+![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/touchpoint.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
