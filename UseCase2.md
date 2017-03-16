@@ -38,8 +38,8 @@
 
 ### Poikkeukset: 
 
-P1.1 Arvioija ei reagoi linkkiin - Järjestelmästä lähtee muistutus ajan x päästä 
-P6.1 Opiskelija ei käy hyväksymässä opinnäytetyötään valmiiksi - Järjestelmästä lähtee muistutus ajan x päästä
+* P1.1 Arvioija ei reagoi linkkiin - Järjestelmästä lähtee muistutus ajan x päästä 
+* P6.1 Opiskelija ei käy hyväksymässä opinnäytetyötään valmiiksi - Järjestelmästä lähtee muistutus ajan x päästä
 
 ### Lopputulos:
 
