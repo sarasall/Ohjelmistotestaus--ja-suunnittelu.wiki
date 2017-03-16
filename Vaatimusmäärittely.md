@@ -4,7 +4,7 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](Asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset]
+* [Sidosryhmät ja profiilikuvaukset] ()
 * [Sidosryhmäkuva](Sidosryhmäkuva)
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
@@ -97,14 +97,15 @@ Alla linkit asiakasprofiileihin:
 | FR6 | Opinnäytetyötä voi selata pdf-muodossa nettiselaimen kautta| Toiminnallinen | Kuka vastaa | 
 | FR7 | Järjestelmässä tulee näkyä arviointien keskitetty keskiarvo | Toiminnallinen | Kuka vastaa | 
 | FR8 | Arviointeja voi nähdä ainoastaan Ohjaaja 1, Ohjaaja 2 ja Opiskelija | Toiminnallinen | Kuka vastaa | 
-| FR9 | Opiskelijan arviointivalikossa tulee pystyä hyväksymään opinnäytetyö valmiiksi | Toiminnallinen | Kuka vastaa | | FR10 | Sivuston tulee toimia suomeksi ja englanniksi | 
+| FR9 | Opiskelijan arviointivalikossa tulee pystyä hyväksymään opinnäytetyö valmiiksi | Toiminnallinen | Kuka vastaa | 
+| FR10 | Sivuston tulee toimia suomeksi ja englanniksi | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| NFR1 | Järjestelmän tulee olla helppokäyttöinen | Mikä osa-alue | Kuka vastaa | 
-| NFR2 | Järjestelmän tuotantokustannusten on jäätävä alle XXXX euron | Liiketoiminta | Kuka vastaa | 
+| NFR1 | Järjestelmän tulee olla helppokäyttöinen | Ohjelmisto | Koodarit | 
+| NFR2 | Järjestelmän tuotantokustannusten on jäätävä alle XXXXX euron | Liiketoiminta | Suunnittelijat | 
 | NFR3 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFR4 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFR5 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
