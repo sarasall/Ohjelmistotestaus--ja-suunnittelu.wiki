@@ -62,6 +62,9 @@ Alla linkit asiakasprofiileihin:
 
 ![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/Asiakaspolku.png)
 
+## Tarttumapinta (Touchpoint)
+
+![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/touchpoint.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
@@ -114,8 +117,8 @@ Alla linkit asiakasprofiileihin:
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| PREQ1 | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| PREQ2 | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| PREQ1 | Sivuston latautuminen ei saa kestää 5 sekuntia kauempaa | Suorituskyky | Kuka vastaa | 
+| PREQ2 | Järjestelmän tulee toimia moitteettomasti 10 ihmisen tarkistellessa opinnäytetyötä yhtäaikaa | Suorituskyky | Kuka vastaa | 
 
 ### Tietoturva?
 
