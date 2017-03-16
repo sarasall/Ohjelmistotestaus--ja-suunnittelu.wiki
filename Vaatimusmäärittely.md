@@ -97,7 +97,7 @@ Alla linkit asiakasprofiileihin:
 | FR6 | Opinnäytetyötä voi selata pdf-muodossa nettiselaimen kautta| Toiminnallinen | Kuka vastaa | 
 | FR7 | Järjestelmässä tulee näkyä arviointien keskitetty keskiarvo | Toiminnallinen | Kuka vastaa | 
 | FR8 | Arviointeja voi nähdä ainoastaan Ohjaaja 1, Ohjaaja 2 ja Opiskelija | Toiminnallinen | Kuka vastaa | 
-| FR9 | Opiskelijan arviointivalikossa tulee pystyä hyväksymään opinnäytetyö valmiiksi | Toiminnallinen | Kuka vastaa | 
+| FR9 | Opiskelijan tunnuksilla tulee pystyä hyväksymään opinnäytetyö valmiiksi | Toiminnallinen | Kuka vastaa | 
 | FR10 | Sivuston tulee toimia suomeksi ja englanniksi | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -114,40 +114,15 @@ Alla linkit asiakasprofiileihin:
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
-### Luotettavuus?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
+| PREQ1 | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| PREQ2 | Vaatimus? | Suorituskyky | Kuka vastaa | 
 
 ### Tietoturva?
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| SREQ001 | Sivustolla käytetään salattua yhteyttä | Tietoturva | Kuka vastaa | 
-| SREQ002 | Sähköpostiin menevä viesti on salattu | Tietoturva | Kuka vastaa | 
-| SREQ003 |  | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
-### Käytettävyys
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| SREQ1 | Sivustolla käytetään salattua yhteyttä | Tietoturva | Kuka vastaa | 
+| SREQ2 | Järjestelmästä lähtevät sähköpostiviestit ovat salattuja | Tietoturva | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
