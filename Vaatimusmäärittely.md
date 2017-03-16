@@ -92,16 +92,16 @@ Alla linkit asiakasprofiileihin:
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| FR1 | Järjestelmään kirjaudutaan JAMKin tunnuksilla | Toiminnallinen | Kuka vastaa | 
-| FR2 | Järjestelmästään voi muokata käyttöoikeuksia | Toiminnallinen | Kuka vastaa | 
-| FR3 | Järjestelmä ilmoittaa sähköpostilla kun opinnäytetyö on valmis arvioitavaksi | Toiminnallinen | Kuka vastaa | 
-| FR4 | Järjestelmä lähettää sähköpostilla muistutuksen mikäli arviointia ei ole tehty x-aikaan mennessä | Toiminnallinen | Kuka vastaa | 
-| FR5 | Järjestelmään pitää pystyä jättämään vapaamuotoisia kommentteja arviointilomakkeeseen | Toiminnallinen | Kuka vastaa | 
-| FR6 | Opinnäytetyötä voi selata pdf-muodossa nettiselaimen kautta| Toiminnallinen | Kuka vastaa | 
-| FR7 | Järjestelmässä tulee näkyä arviointien keskitetty keskiarvo | Toiminnallinen | Kuka vastaa | 
-| FR8 | Arviointeja voi nähdä ainoastaan Ohjaaja 1, Ohjaaja 2 ja Opiskelija | Toiminnallinen | Kuka vastaa | 
-| FR9 | Opiskelijan tunnuksilla tulee pystyä hyväksymään opinnäytetyö valmiiksi | Toiminnallinen | Kuka vastaa | 
-| FR10 | Sivuston tulee toimia suomeksi ja englanniksi | 
+| FR1 | Järjestelmään kirjaudutaan JAMKin tunnuksilla | Toiminnallinen | Koodarit | 
+| FR2 | Järjestelmästään voi muokata käyttöoikeuksia | Toiminnallinen | Koodarit | 
+| FR3 | Järjestelmä ilmoittaa sähköpostilla kun opinnäytetyö on valmis arvioitavaksi | Toiminnallinen | Koodarit | 
+| FR4 | Järjestelmä lähettää sähköpostilla muistutuksen mikäli arviointia ei ole tehty x-aikaan mennessä | Toiminnallinen | Koodarit | 
+| FR5 | Järjestelmään pitää pystyä jättämään vapaamuotoisia kommentteja arviointilomakkeeseen | Toiminnallinen | Koodarit | 
+| FR6 | Opinnäytetyötä voi selata pdf-muodossa nettiselaimen kautta| Toiminnallinen | Koodarit | 
+| FR7 | Järjestelmässä tulee näkyä arviointien keskitetty keskiarvo | Toiminnallinen | Koodarit | 
+| FR8 | Arviointeja voi nähdä ainoastaan Ohjaaja 1, Ohjaaja 2 ja Opiskelija | Toiminnallinen | Koodarit | 
+| FR9 | Opiskelijan tunnuksilla tulee pystyä hyväksymään opinnäytetyö valmiiksi | Toiminnallinen | Koodarit | 
+| FR10 | Sivuston tulee toimia suomeksi ja englanniksi | Toiminnallinen | Koodarit |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
@@ -109,8 +109,8 @@ Alla linkit asiakasprofiileihin:
 |:-:|:-:|:-:|:-:|
 | NFR1 | Järjestelmän tulee olla helppokäyttöinen | Ohjelmisto | Koodarit | 
 | NFR2 | Järjestelmän tuotantokustannusten on jäätävä alle XXXXX euron | Liiketoiminta | Suunnittelijat | 
-| NFR3 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| NFR4 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFR3 | Sivusto skaalautuu kaikille laitteille | Ohjelmisto | Koodarit | 
+| NFR4 | Järjestelmään tulee pystyä lataamaan XXX Mt-kokoinen tiedosto | Ohjelmisto | Ylläpito | 
 | NFR5 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 ### Suorituskyky? (Performance)
@@ -118,7 +118,7 @@ Alla linkit asiakasprofiileihin:
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | PREQ1 | Sivuston latautuminen ei saa kestää 5 sekuntia kauempaa | Suorituskyky | Kuka vastaa | 
-| PREQ2 | Järjestelmän tulee toimia moitteettomasti 10 ihmisen tarkistellessa opinnäytetyötä yhtäaikaa | Suorituskyky | Kuka vastaa | 
+| PREQ2 | Järjestelmän tulee toimia moitteettomasti usean ihmisen tarkistellessa opinnäytetyötä yhtäaikaa | Suorituskyky | kuka vastaa | 
 
 ### Tietoturva?
 
