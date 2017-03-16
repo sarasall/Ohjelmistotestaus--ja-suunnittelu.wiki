@@ -111,7 +111,7 @@ Alla linkit asiakasprofiileihin:
 | NFR2 | Järjestelmän tuotantokustannusten on jäätävä alle XXXXX euron | Liiketoiminta | Suunnittelijat | 
 | NFR3 | Sivusto skaalautuu kaikille laitteille | Ohjelmisto | Koodarit | 
 | NFR4 | Järjestelmään tulee pystyä lataamaan XXX Mt-kokoinen tiedosto | Ohjelmisto | Ylläpito | 
-| NFR5 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFR5 | Varmuuskopiointi säännöllisin väliajoin | Ylläpito | Ylläpito | 
 
 ### Suorituskyky? (Performance)
 
