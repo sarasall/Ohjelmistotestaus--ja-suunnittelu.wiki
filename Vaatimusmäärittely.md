@@ -130,7 +130,9 @@ Alla linkit asiakasprofiileihin:
 
 ## Palvelu MockUp-prototyyppi
 
-[Prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9RSVRocm12TzlYcjdKeGtxMGMzc0lSQTNMVXNKYkJyTA==)
+[Linkki prototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF9RSVRocm12TzlYcjdKeGtxMGMzc0lSQTNMVXNKYkJyTA==)
+
+![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/ARVOkirjautuminen.jpg)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
