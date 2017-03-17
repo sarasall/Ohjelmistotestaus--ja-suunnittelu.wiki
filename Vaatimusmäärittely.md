@@ -139,7 +139,7 @@ Alla linkit asiakasprofiileihin:
 | Numero |  Ominaisuus | 
 | :-: | :-: | 
 | [Ominaisuus 1](Ominaisuus-sisäänkirjautuminen) | Sisäänkirjautuminen | 
-| [Ominaisuus 2](Ominaisuus 2 Opinnäytetyön lataaminen arviointityökaluun) | Opinnäytetyön lataaminen | 
+| [Ominaisuus 2](Ominaisuus-2-Opinnäytetyön-lataaminen-arviointityökaluun) | Opinnäytetyön lataaminen | 
 | [Ominaisuus 3](Ominaisuus-3-Opinnäytetyön-arviointi) | Opinnäytetyön arviointi | 
  
 ## Julkaisun suunnitelma
