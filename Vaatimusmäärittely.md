@@ -130,7 +130,7 @@ Alla linkit asiakasprofiileihin:
 
 ## Palvelu MockUp-prototyyppi
 
-![](https://www.fluidui.com/editor/live/livePreview/cF9RSVRocm12TzlYcjdKeGtxMGMzc0lSQTNMVXNKYkJyTA==)
+[Prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9RSVRocm12TzlYcjdKeGtxMGMzc0lSQTNMVXNKYkJyTA==)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
