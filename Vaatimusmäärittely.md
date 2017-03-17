@@ -93,7 +93,7 @@ Alla linkit asiakasprofiileihin:
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | FR1 | Järjestelmään kirjaudutaan JAMKin tunnuksilla | Toiminnallinen | Koodarit | 
-| FR2 | Järjestelmästään voi muokata käyttöoikeuksia | Toiminnallinen | Koodarit | 
+| FR2 | Järjestelmästä voi muokata käyttöoikeuksia Ohjaaja 1 tunnuksilla | Toiminnallinen | Koodarit | 
 | FR3 | Järjestelmä ilmoittaa sähköpostilla kun opinnäytetyö on valmis arvioitavaksi | Toiminnallinen | Koodarit | 
 | FR4 | Järjestelmä lähettää sähköpostilla muistutuksen mikäli arviointia ei ole tehty x-aikaan mennessä | Toiminnallinen | Koodarit | 
 | FR5 | Järjestelmään pitää pystyä jättämään vapaamuotoisia kommentteja arviointilomakkeeseen | Toiminnallinen | Koodarit | 
@@ -137,12 +137,12 @@ Alla linkit asiakasprofiileihin:
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
-| Ominaisuus | Prioriteetti | Muuta |
+| Numero |  Ominaisuus | 
 | :-: | :-: | :-: |
-| [Ominaisuus 1](Ominaisuus-sisäänkirjautuminen) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
+| [Ominaisuus 1](Ominaisuus-sisäänkirjautuminen) | Sisäänkirjautuminen| 
+| [Ominaisuus 2](Ominaisuus 2 Opinnäytetyön lataaminen arviointityökaluun) | Opinnäytetyön lataaminen | 
+| [Ominaisuus 3](Ominaisuus-3-Opinnäytetyön-arviointi) | Opinnäytetyön arviointi | 
+ 
 ## Julkaisun suunnitelma
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
