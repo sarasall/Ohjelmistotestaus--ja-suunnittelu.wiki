@@ -1,12 +1,11 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus sisäänkirjautuminen
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Sara Sallinen
+* Status: Ehdotus
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Sisäänkirjautumisessa on kaksi vaihtoehtoa. Voi kirjautua JAMKin tunnuksilla mikäli on opiskelija/työntekijä JAMKissa. Mikäli henkilö on ulkopuolinen, käyttää hän kirjautuessaan väliaikaisia tunnuksia, mitkä on tilattu Ohjaaja 1 toimesta kun opinnäytetyö päätetään ladata järjestelmään. 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
@@ -24,8 +23,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
+![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/ominaisuus1kirjautuminen.png)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
