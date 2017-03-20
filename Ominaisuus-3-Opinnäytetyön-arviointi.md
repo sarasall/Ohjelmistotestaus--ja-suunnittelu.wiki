@@ -1,7 +1,7 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus 3: Opinnäytetyön arviointi
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Sara Sallinen
+* Status: Ehdotus
 
 ### Kuvaus
 
