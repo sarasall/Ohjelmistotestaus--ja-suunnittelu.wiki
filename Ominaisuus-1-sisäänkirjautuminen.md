@@ -1,4 +1,4 @@
-# Ominaisuus sisäänkirjautuminen
+# Ominaisuus 1: Sisäänkirjautuminen
 
 * Ominaisuuden vastuuhenkilö: Sara Sallinen
 * Status: Ehdotus
