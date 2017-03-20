@@ -24,7 +24,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/ominaisuus2lataaminenpng.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
