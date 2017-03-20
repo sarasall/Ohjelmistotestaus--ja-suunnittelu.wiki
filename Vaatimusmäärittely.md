@@ -132,7 +132,7 @@ Alla linkit asiakasprofiileihin:
 
 [Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_QIThrmvO9Xr7Jxkq0c3sIRA3LUsJbBrL.1489755328031)
 
-![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/ARVOkirjautuminen.jpg)
+![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/kirjautuminen0.jpg)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
