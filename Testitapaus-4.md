@@ -44,8 +44,8 @@ Askel ja odotettu tulos
 
 ### Testin lopputilanne (End-State)
 
-Ohjaaja 1 ei saanut sähköpostia perille.
-
+Opiskelijan tunnuksilla opinnäytetyön merkitseminen valmiiksi onnistui. Ohjaaja 1 sai sähköpostiinsa tiedon valmistumisesta.
+ 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 * PASS: Testi onnistui oppilaan tunnuksilla opinnäytetyön hyväksymisen kannalta.
