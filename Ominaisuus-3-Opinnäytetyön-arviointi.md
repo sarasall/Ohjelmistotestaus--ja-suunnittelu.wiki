@@ -18,7 +18,6 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätesteinä ta
 
 * _Oppilaana haluan arvioinnin olevan selkeästi muotoiltu, että arviointien tekeminen on helpompaa_
 * _Ohjaajana haluan jättää vapaamuotoisia kommentteja, että palaute on moniulotteisempaa_
-#3
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
@@ -27,12 +26,15 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätesteinä ta
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä näkee ilmoituksen onnistuneesta arvioinnin jättämisestä
+* Käyttäjä näkee ilmoituksen epäonnistuneesta arvioinnin jättämisestä
+* Käyttäjän on pakko jättää jokaiseen kohtaan arviointi
+* Käyttäjä voi ohittaa vapaamuotoisen kommentin jättämisen
+* Mikäli arvioija ei ole reagoinut sähköpostiin tulleeseen arviointipyyntöön, saa hänmuistutuksen X-ajan kuluttua automaattisesti
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* 
 * 
 
 ### Ominaisuuteen liittyvät rajaukset
@@ -56,4 +58,4 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätesteinä ta
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hyväksytty/ Hylätty | Hyväksytty |
