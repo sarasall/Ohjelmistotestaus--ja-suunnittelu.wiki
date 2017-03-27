@@ -40,14 +40,12 @@ Askel ja odotettu tulos
  
 ### Huomioitava testin aikana
 
-* Mikäli järjestenkö havaitsee viruksen tiedostossa, saa käyttäjä ilmoituksen
-* Mikäli tiedosto on liian suuri, saa käytäjä ilmoituksen
-* Mikäli lataaminen epäonnistuu, käyttäjä saa ilmoituksen
+* Opinnäytetyö voidaan kirjata valmiiksi ainostaan Opiskelijan ja Ohjaaja 1 oikeuksilla
 
 ### Testin lopputilanne (End-State)
 
-Suurikokoisen tiedoston lataaminen onnistui ilman ongelmia. 
+Ohjaaja 1 ei saanut sähköpostia perille.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: Testi onnistui
+* PASS: Testi onnistui oppilaan tunnuksilla opinnäytetyön hyväksymisen kannalta.
