@@ -21,17 +21,19 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![]()
+![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/lataaminenOminaisuus2.jpg)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Järjestelmästä tulee pystyä poistamaan ladattu tiedosto
 * Järjestelmään tulee pystyä lataamaan yleisimmät tiedostomuodot
 
+
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Järjestelmän tulee olla helppokäyttöinen
 * Järjestelmän tulee sallia tarpeeksi suuret tiedostokoot
+* Järjestelmään tulee tarkistaa ettei ladattu tiedosto sisällä viruksia tai haittaohjelmia
 
 ### Ominaisuuteen liittyvät rajaukset
 
