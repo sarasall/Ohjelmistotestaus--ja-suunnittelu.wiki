@@ -1,22 +1,22 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : 1
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Sara Sallinen
+  * Testitapauksen hyväksyjä: Pertti Perkkola
+  * Luontipvm : 02.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* Versio 0.1 - 29.03.2017 - Pertti - Testitapaus luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Tällä testillä pyritään testamaan sisäänkirjautumisen onnistumista JAMKin tunnuksilla ja väliaikaisilla tunnuksilla.
 
 ### Lähde testille
 
 Minkä pohjalta testi on suunniteltu?
 
-* vaatimus,ominaisuus,
+* Testi on suunniteltu [Ominaisuus 1: Sisäänkirjautuminen](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/wiki/Ominaisuus-1-sis%C3%A4%C3%A4nkirjautuminen#ominaisuus-1-sis%C3%A4%C3%A4nkirjautuminen)-pohjalta
 
 ### Alkutilanne (Pre-state): 
 
