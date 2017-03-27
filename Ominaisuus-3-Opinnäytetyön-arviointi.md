@@ -5,15 +5,13 @@
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Opinnäytetyön arviointi tapahtuu arviointityökalun kautta kirjautumisen jälkeen. Arviointityökalun arvioinnissa noudatetaan JAMkin yhteisiä arviointikriteerejä, joiden yhdenmukaisuus varmistetaan tekemällä sivustolle yhtenäisen osion, missä valitaan arvioit opinnäytetyön eri osa-alueista arvoasteikolla 1-5. Tämän lisäksi arviointiin on mahdollista jättää vapaamuotoinen kommentti, jotta opiskelija voi tarvittaessa muokata opinnäytetyötään ennen lopullista palautusta.
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* [Use Case 2 Arviointi](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/wiki/UseCase2)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
