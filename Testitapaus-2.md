@@ -15,7 +15,7 @@ Tällä testillä pyritään testamaan opinnäytetyön lataamista arviointityök
 ### Lähde testille
 
 
-* Testi on suunniteltu [Ominaisuus 1: Sisäänkirjautuminen](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/wiki/Ominaisuus-2-Opinn%C3%A4ytety%C3%B6n-lataaminen-arviointity%C3%B6kaluun)-pohjalta
+* Testi on suunniteltu Ominaisuus 2: Opinnäytetyön lataaminen arviointityökaluun](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/wiki/Ominaisuus-2-Opinn%C3%A4ytety%C3%B6n-lataaminen-arviointity%C3%B6kaluun)-pohjalta
 
 ### Alkutilanne (Pre-state): 
 
@@ -36,12 +36,14 @@ Askel ja odotettu tulos
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Mikäli järjestenkö havaitsee viruksen tiedostossa, saa käyttäjä ilmoituksen
+* Mikäli tiedosto on liian suuri, saa käytäjä ilmoituksen
+* Mikäli lataaminen epäonnistuu, käyttäjä saa ilmoituksen
 
 ### Testin lopputilanne (End-State)
 
+Suurikokoisen tiedoston lataaminen onnistui ilman ongelmia. 
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Testi onnistui
