@@ -7,7 +7,7 @@
 
 Opinnäytetyö ladataan arviointityökaluun kirjautumalla ensin sisään voimassaolevilla JAMKin tunnuksilla (opiskelija/työntekijä) tai erikseen tilatuilla väliaikaisilla tunnuksilla (työnantaja/tilaaja). Järjestelmästä löytyy erillinen sivu, mistä opinnäytetyö päästään lataamaan. 
  
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+### Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
@@ -28,7 +28,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Järjestelmästä tulee pystyä poistamaan ladattu tiedosto
 * Järjestelmään tulee pystyä lataamaan yleisimmät tiedostomuodot
 
-
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Järjestelmän tulee olla helppokäyttöinen
@@ -38,7 +37,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Lataamiseen käyttöoikeus ainoastaan opinnäytetyötä tekevällä Opiskelijalla ja Ohjaaja 1:llä
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
@@ -50,11 +49,10 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 | [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
 | [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
 | [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
 
 
 ###  Aikataulu
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty | - |
+| Hyväksytty | X |
