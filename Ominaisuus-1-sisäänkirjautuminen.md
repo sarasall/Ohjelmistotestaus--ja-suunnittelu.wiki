@@ -29,7 +29,7 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätesteinä ta
 * JAMKin työntekijät voivat kirjautua voimassaolevilla JAMKin tunnuksilla
 * Työnantaja/tilaaja voi kirjautua palveluun väliaikaisilla tunnuksilla
 
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 
 * Kirjautuminen saa kestää < 0.5 s
 
