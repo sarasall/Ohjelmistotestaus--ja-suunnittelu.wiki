@@ -34,6 +34,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Järjestelmän tulee olla helppokäyttöinen
 * Järjestelmän tulee sallia tarpeeksi suuret tiedostokoot
 * Järjestelmään tulee tarkistaa ettei ladattu tiedosto sisällä viruksia tai haittaohjelmia
+* Varmuuskopiointi säännöllisin väliajoin
 
 ### Ominaisuuteen liittyvät rajaukset
 
