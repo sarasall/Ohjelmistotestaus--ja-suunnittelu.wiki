@@ -1,7 +1,7 @@
 # Ominaisuus 1: Sisäänkirjautuminen
 
 * Ominaisuuden vastuuhenkilö: Sara Sallinen
-* Status: Ehdotus
+* Status: Hyväksytty
 
 ### Kuvaus
 
@@ -16,8 +16,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan, että palveluun voi kirjautua olemassaolevilla JAMKin tunnuksilla
-* Käyttäjänä haluan, että ongelmatilanteissa saa apua kirjautumiseen tukihenkilöiltä
+* _Käyttäjänä haluan, että palveluun voi kirjautua olemassaolevilla JAMKin tunnuksilla_
+* _Käyttäjänä haluan, että ongelmatilanteissa saa apua kirjautumiseen tukihenkilöiltä_
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
@@ -54,4 +54,4 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty | - |
+| Hyväksytty | X |
