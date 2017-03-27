@@ -39,12 +39,12 @@ Askel ja odotettu tulos
 
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Mikäli käyttäjän tunnukset eivät ole aktiiviset tai salasanaa syötetään väärin, saa hän siitä virheilmoituksen
 
 ### Testin lopputilanne (End-State)
 
+Kirjautuminen järjestelmään onnistui ongelmitta.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Onnistunut testi
