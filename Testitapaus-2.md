@@ -29,7 +29,7 @@ Askel ja odotettu tulos
 
  1. Step - Järjestelmän valikosta valitaan välilehti "Opinnäytetyö" 
  2. Step - Opinnäytetyön valikosta valitaan "Lataa"
- 3. Step - Järjestelmästä painetaa +-merkin kuvaa ja valitaan haluttu tiedosto
+ 3. Step - Järjestelmästä painetaan +-merkin kuvaa ja valitaan haluttu tiedosto
  4. Step - Järjestelmä skannaa tiedoston virusten varalta
  5. Step - Opinnäytetyö latautuu palveluun
  6. Step - Käyttäjä saa ilmoituksen opinnäytetyön onnistuneesta lisäämisestä
