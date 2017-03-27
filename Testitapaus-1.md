@@ -20,22 +20,23 @@ Minkä pohjalta testi on suunniteltu?
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Opiskelijalla on voimassaoleva opiskeluoikeus 
+* Opiskelijalla/JAMKin työntekijällä tulee olla voimassaolevat tunnukset
+* Ohjaaja 1 on tilannut työnantajalle/tilaajalle väliaikaiset tunnukset
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 
+ 1. Step - Käyttäjä siirtyy järjestelmän sivustolle
+ 2. Step - Käyttäjä valitsee kirjautumistavan (JAMK-tunnukset tai väliaikaiset tunnukset)
+ 3. Step - Käyttäjä syöttää käyttäjätunnuksen
+ 4. Step - Käyttäjä syöttää salasanan
+ 5. Step - Käyttäjä klikkaa Kirjaudu-sisään painiketta
+ 6. Step - Järjestelmä tarkistaa tunnusten oikeellisuuden
+ 6. Step - Käyttäjä on kirjautunut sisälle palveluun
+
 ### Huomioitava testin aikana
 
 * Huomio 1
