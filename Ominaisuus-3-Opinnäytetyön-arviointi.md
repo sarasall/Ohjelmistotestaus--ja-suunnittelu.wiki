@@ -9,15 +9,15 @@ Opinnäytetyön arviointi tapahtuu arviointityökalun kautta kirjautumisen jälk
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 * [Use Case 2 Arviointi](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/wiki/UseCase2)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* _Oppilaana haluan arvioinnin olevan selkeästi muotoiltu, että arviointien tekeminen on helpompaa_
+* _Ohjaajana haluan jättää vapaamuotoisia kommentteja, että palaute on moniulotteisempaa_
 #3
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
