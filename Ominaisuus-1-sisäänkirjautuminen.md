@@ -38,7 +38,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Autentikoinnin on noudatettava standardia ZZZ123.1
 
 
-### Ominaisuuuteen liittyävät testitapaukset
+### Ominaisuuteen liittyvät testitapaukset
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
