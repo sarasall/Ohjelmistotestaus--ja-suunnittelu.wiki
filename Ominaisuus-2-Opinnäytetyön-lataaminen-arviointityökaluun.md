@@ -5,36 +5,33 @@
 
 ### Kuvaus
 
-Opinnäytetyö ladataan arviointityökaluun kirjautumalla ensin sisään voimassaolevilla JAMKin tunnuksilla (opiskelija/työntekijä) tai erikseen tilatuilla väliaikaisilla tunnuksilla (työnantaja/tilaaja).
+Opinnäytetyö ladataan arviointityökaluun kirjautumalla ensin sisään voimassaolevilla JAMKin tunnuksilla (opiskelija/työntekijä) tai erikseen tilatuilla väliaikaisilla tunnuksilla (työnantaja/tilaaja). Järjestelmästä löytyy erillinen sivu, mistä opinnäytetyö päästään lataamaan. 
  
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 * [Use Case 1 Opinnäytetyön lataaminen arviointityökaluun](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/wiki/UseCase1)
 * [Use Case 2 Arviointi](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/wiki/UseCase2)
 
-
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Käyttäjänä haluan, että lataaminen on yksinkertaista, jotta kaikki osaavat tehdä sen_ 
+* _Käyttäjänä haluan, että minulla on mahdollisuus ladata eri tiedostomuodossa olevia tiedostoja_
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/blob/master/ominaisuus2lataaminenpng.png)
-
+![]()
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Järjestelmästä tulee pystyä poistamaan ladattu tiedosto
+* Järjestelmään tulee pystyä lataamaan yleisimmät tiedostomuodot
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Järjestelmän tulee olla helppokäyttöinen
+* Järjestelmän tulee sallia tarpeeksi suuret tiedostokoot
 
 ### Ominaisuuteen liittyvät rajaukset
 
