@@ -1,7 +1,7 @@
 # Ominaisuus 2: Opinnäytetyön lataaminen arviointityökaluun
 
 * Ominaisuuden vastuuhenkilö: Sara Sallinen
-* Status: Ehdotus
+* Status: Hyväksytty
 
 ### Kuvaus
 
@@ -16,8 +16,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lataaminen on yksinkertaista, jotta kaikki osaavat tehdä sen_ 
-* _Käyttäjänä haluan, että minulla on mahdollisuus ladata eri tiedostomuodossa olevia tiedostoja_
+* _Käyttäjänä haluan, että lataaminen on yksinkertaista, jotta osaan tehdä sen_ 
+* _Käyttäjänä haluan, että minulla on mahdollisuus ladata eri tiedostomuodossa olevia tiedostoja työkaluun_
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
@@ -57,4 +57,4 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hyväksytty | - |
