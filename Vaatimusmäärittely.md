@@ -117,16 +117,16 @@ Alla linkit asiakasprofiileihin:
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| PREQ1 | Sivuston latautuminen ei saa kestää 5 sekuntia kauempaa | Suorituskyky | Kuka vastaa | 
-| PREQ2 | Järjestelmän tulee toimia moitteettomasti usean ihmisen tarkistellessa opinnäytetyötä yhtäaikaa | Suorituskyky | kuka vastaa | 
+| PREQ1 | Sivuston latautuminen ei saa kestää 5 sekuntia kauempaa | Suorituskyky | Ylläpito | 
+| PREQ2 | Järjestelmän tulee toimia moitteettomasti usean ihmisen tarkistellessa opinnäytetyötä yhtäaikaa | Suorituskyky | Ylläpito | 
 
 ### Tietoturva?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| SREQ1 | Sivustolla käytetään salattua yhteyttä | Tietoturva | Kuka vastaa | 
-| SREQ2 | Järjestelmästä lähtevät sähköpostiviestit ovat salattuja | Tietoturva | Kuka vastaa | 
-
+| SREQ1 | Sivustolla käytetään salattua yhteyttä | Tietoturva | Ylläpito  | 
+| SREQ2 | Järjestelmästä lähtevät sähköpostiviestit ovat salattuja | Tietoturva | Ylläpito  | 
+| SREQ2 | Järjestelmään tulee tarkistaa ettei ladattu tiedosto sisällä viruksia tai haittaohjelmia | Tietoturva | Ylläpito | 
 
 ## Palvelu MockUp-prototyyppi
 
@@ -156,28 +156,7 @@ Alla linkit asiakasprofiileihin:
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
 
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+vaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
@@ -194,18 +173,5 @@ ER-kaavio
 
 
 
-### Dokumentit, standardit ja lähteet
-
-
-
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
 
 
