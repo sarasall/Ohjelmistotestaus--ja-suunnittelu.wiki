@@ -27,12 +27,12 @@ Tällä testillä pyritään testamaan opinnäytetyön lataamista arviointityök
 
 Askel ja odotettu tulos
 
- 1. Järjestelmän menu valikosta valitaan välilehti Opinnäytetyö 
- 1. Opinnäytetyön valikosta valitaan "Lataa"
- 1. Järjestelmästä painetaa +-merkin kuvaa ja valitaan haluttu tiedosto
- 1. Järjestelmä skannaa tiedoston virusten varalta
- 1. Opinnäytetyö latautuu palveluun
- 1. Käyttäjä saa ilmoituksen opinnäytetyön onnistuneesta lisäämisestä
+ 1. Step - Järjestelmän menu valikosta valitaan välilehti Opinnäytetyö 
+ 2. Step - Opinnäytetyön valikosta valitaan "Lataa"
+ 3. Step - Järjestelmästä painetaa +-merkin kuvaa ja valitaan haluttu tiedosto
+ 4. Step - Järjestelmä skannaa tiedoston virusten varalta
+ 5. Step - Opinnäytetyö latautuu palveluun
+ 6. Step - Käyttäjä saa ilmoituksen opinnäytetyön onnistuneesta lisäämisestä
  
 ### Huomioitava testin aikana
 
