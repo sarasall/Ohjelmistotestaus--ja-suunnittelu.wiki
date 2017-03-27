@@ -7,7 +7,7 @@
 
 Sisäänkirjautumisessa on kaksi vaihtoehtoa. Voi kirjautua JAMKin tunnuksilla mikäli on opiskelija/työntekijä JAMKissa. Mikäli henkilö on ulkopuolinen, käyttää hän kirjautuessaan väliaikaisia tunnuksia, mitkä on tilattu Ohjaaja 1 toimesta kun opinnäytetyö päätetään ladata järjestelmään. 
 
-### Tärkeimmät ominaisuuksien liittyvät käyttötapaukset (Use Cases)
+### Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
 
 Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
