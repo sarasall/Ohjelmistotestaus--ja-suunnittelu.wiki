@@ -11,15 +11,13 @@ Sisäänkirjautumisessa on kaksi vaihtoehtoa. Voi kirjautua JAMKin tunnuksilla m
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* [Use Case 2 Arviointi](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/wiki/UseCase2)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
 * Käyttäjänä haluan, että palveluun voi kirjautua olemassaolevilla JAMKin tunnuksilla
 * Käyttäjänä haluan, että ongelmatilanteissa saa apua kirjautumiseen tukihenkilöiltä
-#3
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
