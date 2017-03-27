@@ -55,4 +55,4 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty | X |
+| Hyväksytty/hylätty | Hyväksytty |
