@@ -40,7 +40,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Lataamiseen käyttöoikeus ainoastaan opinnäytetyötä tekevällä Opiskelijalla ja Ohjaaja 1:llä
 
 
-### Ominaisuuuteen liittyävät testitapaukset
+### Ominaisuuteen liittyvät testitapaukset
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
