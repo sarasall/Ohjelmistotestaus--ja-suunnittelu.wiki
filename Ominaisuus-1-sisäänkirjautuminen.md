@@ -34,7 +34,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Kirjautuminen saa kestää < 0.5 s
-* T
 
 ### Ominaisuuteen liittyvät rajaukset
 
