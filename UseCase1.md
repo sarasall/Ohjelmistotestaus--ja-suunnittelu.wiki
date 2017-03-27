@@ -18,7 +18,7 @@
 * Oppilaalla oltava aihe minkä koulutusvastaava on hyväksynyt
 * Koulutusvastaava on ilmoittanut hyväksytyn aiheen Ohjaaja 1:lle
 * Ohjaaja 1:llä on JAMKin tunnukset voimassa
-* Oppilas ja Ohjaaja 1 ovat käyneet opinnäytetyötä useaan kertaan läpi ja opinnäytetyö on lähestulkoon valmis arvioitavaksi.
+* Oppilas ja Ohjaaja 1 ovat käyneet opinnäytetyötä useaan kertaan läpi ja opinnäytetyö on lähestulkoon valmis arvioitavaksi
 
 ### Käyttötapauksen kuvaus:
  
