@@ -42,7 +42,7 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätesteinä ta
 * Jätettyjä arviointeja ei pysty muokkamaan toisen henkilön tunnuksilla
 
 
-### Ominaisuuuteen liittyävät testitapaukset
+### Ominaisuuteen liittyvät testitapaukset
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
