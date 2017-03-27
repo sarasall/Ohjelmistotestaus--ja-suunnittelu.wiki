@@ -34,12 +34,12 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätesteinä ta
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* 
-* 
+* Opiskelijalla tulee olla voimassaolevat tunnukset
+* Arvioijilla tulee olla käyttöoikeus arvioinnin jättämiseen
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Jätettyjä arviointeja ei pysty muokkamaan toisen henkilön tunnuksilla
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
