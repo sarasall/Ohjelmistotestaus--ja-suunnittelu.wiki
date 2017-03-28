@@ -44,6 +44,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
+| [Testitapaus 1](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/wiki/Testitapaus-1)  | Ominaisuus 1 | Pertti |
 | [Testitapaus 2](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/wiki/Testitapaus-2)  | Ominaisuus 2 | Pertti |
 | [Testitapaus 3](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/wiki/UseCase2)  | Use Case 2 | Pertti |
 
