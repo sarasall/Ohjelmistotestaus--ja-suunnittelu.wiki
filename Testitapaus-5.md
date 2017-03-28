@@ -27,25 +27,18 @@ Minkä pohjalta testi on suunniteltu?
 ### Testiaskeleet (Test Steps)
 
 Askel ja odotettu tulos
-
  1. Step - Järjestelmän valikosta valitaan välilehti "Opinnäytetyö" 
  2. Step - Opinnäytetyön valikosta valitaan "Arvioinnit"
- 3. Step - "Arviointi"-välilehdeltä valitaan "Aloita arviointi"
- 4. Step - Jätetään arvioinnit 1-5 asteikoilla kaikkiin kohtiin
- 5. Step - Jätetään vapaamuotoinen kommentti opinnäytetyöstä
- 6. Step - Valitaan "Tallenna arvio"
- 7. Step - Järjestelmä tallentaa jätetyn arvion järjetestelmään 
- 8. Step - Käyttäjä saa ilmoituksen opinnäytetyön onnistuneesta arvioinnista
- 9. Step - Järjestelmä ilmoittaa automaattisesti jätetystä arvioinnista Opiskelijalle sähköpostitse
+ 3. Step - "Arviointi"-välilehdeltä tarkastellaan "Arviointien tila"-näkymää, alapuolella näkyvissä vastanneiden arviot
 
 ### Huomioitava testin aikana
 
-* Mikäli arvioinnissa tapahtuu virhe, saa käyttäjä tästä ilmoituksen
+* Mikäli järjestelmään on kirjauduttu vertaisarvioijan/tilaajan tunnuksilla, ei hän näe arviointien keskitettyä keskiarvoa
 
 ### Testin lopputilanne (End-State)
 
-Arvioinnin jättäminen onnistui suunnitelman mukaan.
+Virheellisesti merkityn käyttöoikeuden vuoksi myös tilaajan väliaikaisilla tunnuksilla oli näkyvissä arviointien tila. Korjataan.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: Onnistunut testi
+* FAIL: Virheelliset käyttöoikeudet
