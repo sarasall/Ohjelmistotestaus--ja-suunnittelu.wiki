@@ -10,21 +10,19 @@
 
 ### Testitapauksen kuvaus
 
-Tällä testillä pyritään testamaan arvioinnin jättämistä järjestelmään.
+Tällä testillä pyritään testamaan keskitetyn keskiarvon näkymistä järjestelmässä.
 
 ### Lähde testille
 
 Minkä pohjalta testi on suunniteltu?
 
-* Testi on suunniteltu [Ominaisuus 3: Opinnäytetyön arviointi](https://github.com/sarasall/Ohjelmistotestaus--ja-suunnittelu/wiki/Ominaisuus-1-sis%C3%A4%C3%A4nkirjautuminen#ominaisuus-1-sis%C3%A4%C3%A4nkirjautuminen)-pohjalta
+* Testi on suunniteltu toiminnallinen vaatimus FR7-pohjalta (Järjestelmässä tulee näkyä arviointien keskitetty keskiarvo)
 
 ### Alkutilanne (Pre-state): 
 
 * Käyttäjällä on voimassalolevat tunnukset palveluun
-* Ohjaaja 1 on lisännyt arvioijille käyttöoikeudet arvioinnin antamiseen
-* Ohjaaja 1 on lisännyt arvioijille käyttöoikeudet opinnäytetyön lukemiseen
-* Käyttäjä on onnistuneesti kirjautunut palveluun
-* Arvioijat ovat saaneet pyynnön arvioinnin suorittamiseen sähköpostiinsa
+* Vähintään kaksi arvioijaa on jättänyt arvionsa järjestelmään
+* Järjestelmään on kirjauduttu Ohjaaja 1, Ohjaaja 2 tai Opiskelijan tunnuksilla
 
 ### Testiaskeleet (Test Steps)
 
